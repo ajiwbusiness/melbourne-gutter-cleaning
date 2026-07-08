@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://melbourne-gutter-cleaning-melbourne.pages.dev/sitemap.xml
